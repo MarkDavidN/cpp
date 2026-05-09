@@ -9,6 +9,6 @@ int main()
   cin>>name;
   cout<<"hello"<<name;
   return 0;
-  
+   
 
 }
