@@ -1,6 +1,7 @@
 #include<iostream>
 #include<ctime>
 using namespace std;
+
 int main(){
     srand(time(0)); 
     int randomnum = rand() % 2 ;
